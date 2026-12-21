@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /assets/*.json
 
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://mjain87.github.io/sunil/sitemap.xml
