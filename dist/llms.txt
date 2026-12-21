@@ -1,0 +1,57 @@
+# WanderRoute Travels
+
+> Tour Packages & Vehicle Rental Across India. WanderRoute Travels offers chauffeur-driven vehicle rental (tempo traveller, bus, Urbania, car) in Mumbai, Delhi, Bangalore, Pune, Hyderabad and tour packages across India, organised by category.
+
+Contact: +91 90000 00000 | info@example.com | Office 12, Sample Business Hub, Main Road, Ghatkopar West, Mumbai, Maharashtra, 400086
+
+## Vehicle Rental
+- [Tempo Traveller on Rent](https://www.example.com/tempo-traveller-on-rent/): 9 to 26 seater tempo traveller for family, group and corporate trips. From ₹18 per km.
+- [Bus on Rent](https://www.example.com/bus-on-rent/): Mini bus and luxury coach hire for large groups, weddings and events. From ₹32 per km.
+- [Force Urbania on Rent](https://www.example.com/urbania-on-rent/): Premium 14 to 17 seater Urbania with luxury interiors. From ₹30 per km.
+- [Car on Rent](https://www.example.com/car-on-rent/): Sedan, SUV and MUV car rental with driver for local and outstation trips. From ₹11 per km.
+- [Rental Rates](https://www.example.com/rental-rates/): per-km rates, minimum km, driver allowance and local packages.
+- [All Vehicle Rental Services](https://www.example.com/vehicle-rental-services/)
+
+## Rental by City
+- [Vehicle Rental in Mumbai](https://www.example.com/vehicle-rental-in-mumbai/)
+- [Vehicle Rental in Delhi](https://www.example.com/vehicle-rental-in-delhi/)
+- [Vehicle Rental in Bangalore](https://www.example.com/vehicle-rental-in-bangalore/)
+- [Vehicle Rental in Pune](https://www.example.com/vehicle-rental-in-pune/)
+- [Vehicle Rental in Hyderabad](https://www.example.com/vehicle-rental-in-hyderabad/)
+
+## Tour Packages by Category
+- [Hill Station Tours](https://www.example.com/tour-packages/hill-station-tours/): Cool weather, snow views and mountain roads: our hill station tour packages cover the best of the Himalayas and the Eastern hills.
+- [Beach & Island Tours](https://www.example.com/tour-packages/beach-island-tours/): Sun, sand and calm backwaters. Pick a beach or island package with comfortable stays and private transfers.
+- [Pilgrimage Tours](https://www.example.com/tour-packages/pilgrimage-tours/): Well-planned yatra packages with easy darshan schedules, vegetarian meals on request and senior-friendly pacing.
+- [Heritage & Culture Tours](https://www.example.com/tour-packages/heritage-culture-tours/): Forts, palaces, temples and living traditions. Explore India's history with guided heritage tours.
+- [Wildlife & Nature Tours](https://www.example.com/tour-packages/wildlife-nature-tours/): Jeep safaris, forest stays and bird watching in India's best national parks and reserves.
+- [Weekend Getaways](https://www.example.com/tour-packages/weekend-getaways/): Short breaks that fit a weekend: quick drives, relaxed stays and zero planning stress.
+
+## Tour Packages
+- [Manali Shimla Tour Package](https://www.example.com/tour-packages/hill-station-tours/manali-shimla-tour-package/): 6D/5N, from ₹18,999 per person
+- [Kashmir Tour Package](https://www.example.com/tour-packages/hill-station-tours/kashmir-tour-package/): 6D/5N, from ₹24,999 per person
+- [Darjeeling Gangtok Tour Package](https://www.example.com/tour-packages/hill-station-tours/darjeeling-gangtok-tour-package/): 6D/5N, from ₹21,999 per person
+- [Goa Tour Package](https://www.example.com/tour-packages/beach-island-tours/goa-tour-package/): 4D/3N, from ₹11,999 per person
+- [Andaman Tour Package](https://www.example.com/tour-packages/beach-island-tours/andaman-tour-package/): 6D/5N, from ₹32,999 per person
+- [Kerala Backwater Tour Package](https://www.example.com/tour-packages/beach-island-tours/kerala-backwater-tour-package/): 6D/5N, from ₹19,999 per person
+- [Char Dham Yatra Package](https://www.example.com/tour-packages/pilgrimage-tours/char-dham-yatra-package/): 10D/9N, from ₹38,999 per person
+- [Varanasi Ayodhya Prayagraj Tour Package](https://www.example.com/tour-packages/pilgrimage-tours/varanasi-ayodhya-prayagraj-tour-package/): 5D/4N, from ₹14,999 per person
+- [Shirdi Nashik Trimbakeshwar Tour Package](https://www.example.com/tour-packages/pilgrimage-tours/shirdi-nashik-trimbakeshwar-tour-package/): 3D/2N, from ₹7,999 per person
+- [Rajasthan Tour Package](https://www.example.com/tour-packages/heritage-culture-tours/rajasthan-tour-package/): 8D/7N, from ₹27,999 per person
+- [Golden Triangle Tour Package](https://www.example.com/tour-packages/heritage-culture-tours/golden-triangle-tour-package/): 5D/4N, from ₹15,999 per person
+- [Mysore Hampi Tour Package](https://www.example.com/tour-packages/heritage-culture-tours/mysore-hampi-tour-package/): 6D/5N, from ₹17,999 per person
+- [Jim Corbett Tour Package](https://www.example.com/tour-packages/wildlife-nature-tours/jim-corbett-tour-package/): 3D/2N, from ₹9,999 per person
+- [Ranthambore Tour Package](https://www.example.com/tour-packages/wildlife-nature-tours/ranthambore-tour-package/): 3D/2N, from ₹11,999 per person
+- [Kaziranga Tour Package](https://www.example.com/tour-packages/wildlife-nature-tours/kaziranga-tour-package/): 5D/4N, from ₹19,999 per person
+- [Lonavala Khandala Weekend Trip](https://www.example.com/tour-packages/weekend-getaways/lonavala-khandala-weekend-trip/): 2D/1N, from ₹3,999 per person
+- [Mahabaleshwar Panchgani Weekend Trip](https://www.example.com/tour-packages/weekend-getaways/mahabaleshwar-panchgani-weekend-trip/): 2D/1N, from ₹4,499 per person
+- [Coorg Weekend Trip](https://www.example.com/tour-packages/weekend-getaways/coorg-weekend-trip/): 3D/2N, from ₹6,999 per person
+
+## Company
+- [About Us](https://www.example.com/about-us/)
+- [Contact Us](https://www.example.com/contact-us/)
+- [FAQs](https://www.example.com/faqs/)
+- [Privacy Policy](https://www.example.com/privacy-policy/)
+- [Terms & Conditions](https://www.example.com/terms-and-conditions/)
+- [Disclaimer](https://www.example.com/disclaimer/)
+- [HTML Sitemap](https://www.example.com/sitemap/)

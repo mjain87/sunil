@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/*.json
+
+Sitemap: https://www.example.com/sitemap.xml
